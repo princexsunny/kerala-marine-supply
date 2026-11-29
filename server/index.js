@@ -118,7 +118,7 @@ app.get(['/Admin.dc.html', '/admin-dashboard.html'], (req, res) =>
 // anyone who asks, so a file dropped in there is on the open internet whether
 // or not anything links to it. Guarding the route is what actually keeps it
 // private; not linking to it is not a control.
-const PRIVATE_PAGES = ['admin.html', 'net-inventory.html', 'boat-yard-split.html', 'expense-calculator.html', 'expense-calculator-legacy.html', 'social-publisher.html'];
+const PRIVATE_PAGES = ['admin.html', 'kfc-amount-calculation.html', 'net-inventory.html', 'boat-yard-split.html', 'expense-calculator.html', 'expense-calculator-legacy.html', 'social-publisher.html'];
 
 PRIVATE_PAGES.forEach((page) => {
   app.get('/' + page, adminAuth, (req, res) => {
