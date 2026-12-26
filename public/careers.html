@@ -55,7 +55,9 @@
   }
   .crew-hero{background:white;border-bottom:2px solid var(--color-divider)}
   .crew-layout{max-width:1280px;margin:auto;padding:64px 40px;display:grid;grid-template-columns:1fr 1.12fr;align-items:center;gap:4%}
-  .crew-art{display:block;width:100%;height:auto;min-width:0;background:white;border-radius:18px;overflow:hidden}
+  .crew-art{display:block;width:100%;height:auto;min-width:0;background:white;align-self:end;border:0;border-radius:0;box-shadow:none}
+  .crew-hero > .crew-layout{padding-bottom:0 !important}
+  @media(min-width:821px){.crew-layout > div{padding-bottom:60px}}
   @media(max-width:820px){
     .crew-layout{grid-template-columns:1fr;gap:32px}
     .crew-art{max-width:620px;justify-self:center}
@@ -93,7 +95,7 @@
       <a href="#roles" class="btn btn-secondary" style="font-size:14px;letter-spacing:0.04em">View open roles</a>
     </div>
    </div>
-   <video class="crew-art" src="images/crew-welcome.mp4" width="1280" height="720" autoplay muted loop playsinline aria-label="Three marine professionals welcoming applicants"></video>
+   <video class="crew-art" src="images/crew-welcome.mp4?v=2" width="1280" height="720" autoplay muted loop playsinline aria-label="Three marine professionals welcoming applicants"></video>
   </div>
 </section>
 
